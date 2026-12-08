@@ -1,0 +1,16 @@
+Tristan Crawford
+Assignment 7 - Answers
+
+1. Three real-world queues (FIFO):
+   - Cars at a drive-through
+   - Customers waiting in a checkout line
+   - Print jobs waiting for a printer
+
+2. Three real-world stacks (LIFO):
+   - Stack of plates
+   - Stack of books
+   - Stack of cafeteria trays
+
+3. No, unit tests only verify the scenarios they test. Untested scenarios and edge cases may still contain bugs.
+
+4. A linked list grows by just adding new nodes, and it has no size limit as long as memory is accessible. On the other hand, when a fixed array runs out of space, a larger array must be created and the existing elements must be copied over. This requires extra work, which slows things down. That's why a linked list is better for stacks and queues.
